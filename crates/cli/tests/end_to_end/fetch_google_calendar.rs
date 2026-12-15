@@ -23,10 +23,6 @@ use crate::support::{
 
 const WORK_FILE_WITH_GOOGLE_CALENDAR_SECTION: &str = "# Today's Work
 
-## Priorities
-
-- Ship end-to-end tests
-
 ## Google Calendar
 
 - 9:00 AM - 9:15 AM | Standup

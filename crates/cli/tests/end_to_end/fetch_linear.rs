@@ -23,10 +23,6 @@ use crate::support::{
 
 const WORK_FILE_WITH_LINEAR_SECTION_FOR_THE_DAY: &str = "# Today's Work
 
-## Priorities
-
-- Ship end-to-end tests
-
 ## Linear
 
 ### In Progress

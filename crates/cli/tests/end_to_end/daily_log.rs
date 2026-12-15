@@ -14,10 +14,6 @@ use crate::support::sandbox::{
 
 const EXPECTED_DAILY_LOG_CONTENT: &str = "# Daily Log - 07-04-2026
 
-## Priorities
-
-- Ship end-to-end tests
-
 ## Log
 
 - Reviewed the auth PR

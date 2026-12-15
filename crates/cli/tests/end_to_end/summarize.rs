@@ -31,10 +31,6 @@ const EXPECTED_SUMMARIZED_DAILY_LOG: &str = "## Summary
 
 ### Today's Work
 
-#### Priorities
-
-- Ship end-to-end tests
-
 #### Log
 
 - Reviewed the auth PR
@@ -46,11 +42,7 @@ const EXPECTED_WEEKLY_LOG: &str = "## Summary
 - Reviewed the auth PR and paired on the release flow
 ";
 
-const PREVIOUS_DEFAULT_WORK_FILE_CONTENT: &str = "# Today's Work
-
-## Priorities
-<!-- What you plan to focus on today. -->
-
+const UNFORMATTED_DEFAULT_WORK_FILE_CONTENT: &str = "# Today's Work
 ## Log
 <!-- Quick capture. Use short bullets; include systems, outcomes, reviews, debugging, meetings, or support work when useful. -->
 ";
@@ -231,10 +223,10 @@ fn summarize_week_writes_the_generated_weekly_log() {
 }
 
 #[test]
-fn summarize_week_accepts_a_work_file_at_the_previous_default() {
+fn summarize_week_accepts_an_unformatted_default_work_file() {
     let sandbox = get_sandbox_configured_for_anthropic();
 
-    sandbox.write_work_file(PREVIOUS_DEFAULT_WORK_FILE_CONTENT);
+    sandbox.write_work_file(UNFORMATTED_DEFAULT_WORK_FILE_CONTENT);
 
     sandbox
         .write_daily_log(MONDAY_DATE, "# Daily Log - 06-29-2026\n\n## Log\n- Planned the week\n");

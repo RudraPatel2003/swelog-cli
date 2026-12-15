@@ -36,10 +36,6 @@ pub const GITHUB_TOKEN: &str = "ghp_end_to_end";
 
 pub const DEFAULT_WORK_FILE_CONTENT: &str = "# Today's Work
 
-## Priorities
-
-<!-- What you plan to focus on today. -->
-
 ## Log
 
 <!-- Quick capture. Use short bullets; include systems, outcomes, reviews, debugging, meetings, or support work when useful. -->
@@ -47,25 +43,16 @@ pub const DEFAULT_WORK_FILE_CONTENT: &str = "# Today's Work
 
 pub const DEFAULT_WORK_FILE_CONTENT_WITHOUT_COMMENTS: &str = "# Today's Work
 
-## Priorities
-
 ## Log
 ";
 
 pub const UNFORMATTED_WORK_FILE_CONTENT: &str = "# Today's Work
-## Priorities
-* Ship end-to-end tests
-
 ## Log
 * Reviewed the auth PR
 * Paired on the release flow
 ";
 
 pub const WRITTEN_WORK_FILE_CONTENT: &str = "# Today's Work
-
-## Priorities
-
-- Ship end-to-end tests
 
 ## Log
 

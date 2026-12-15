@@ -21,10 +21,6 @@ use crate::support::{
 
 const WORK_FILE_WITH_GITHUB_SECTION: &str = r#"# Today's Work
 
-## Priorities
-
-- Ship end-to-end tests
-
 ## GitHub
 
 ### Opened
@@ -50,10 +46,6 @@ const WORK_FILE_WITH_GITHUB_SECTION: &str = r#"# Today's Work
 "#;
 
 const DAILY_LOG_WITH_GITHUB_SECTION: &str = r#"# Daily Log - 07-04-2026
-
-## Priorities
-
-- Ship end-to-end tests
 
 ## GitHub
 
