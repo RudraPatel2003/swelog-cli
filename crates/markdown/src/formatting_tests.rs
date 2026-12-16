@@ -79,12 +79,11 @@ fn format_markdown_leaves_obsidian_syntax_unchanged() {
 #[test]
 fn format_markdown_normalizes_headings_bullets_and_blank_lines() {
     let markdown = r"# Today's Work
-## Priorities
-* Ship the *retry* fix
 
 
 
 ## Log
+* Shipped the *retry* fix
 * Paired on billing
 ";
 
@@ -92,12 +91,9 @@ fn format_markdown_normalizes_headings_bullets_and_blank_lines() {
 
     let expected_markdown = r"# Today's Work
 
-## Priorities
-
-- Ship the _retry_ fix
-
 ## Log
 
+- Shipped the _retry_ fix
 - Paired on billing
 ";
 

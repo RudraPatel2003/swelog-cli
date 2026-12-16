@@ -31,10 +31,6 @@ use crate::support::{
 
 const WORK_FILE_WITH_SENTRY_SECTION: &str = "# Today's Work
 
-## Priorities
-
-- Ship end-to-end tests
-
 ## Sentry
 
 ### Escalating
@@ -56,10 +52,6 @@ const WORK_FILE_WITH_SENTRY_SECTION: &str = "# Today's Work
 ";
 
 const WORK_FILE_WITH_RESOLVED_SENTRY_ISSUES: &str = "# Today's Work
-
-## Priorities
-
-- Ship end-to-end tests
 
 ## Sentry
 
