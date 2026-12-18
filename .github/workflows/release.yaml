@@ -140,6 +140,10 @@ jobs:
       - create-release
       - build
 
+    permissions:
+      contents: write
+      id-token: write
+
     env:
       RELEASE_TAG: ${{ needs.create-release.outputs.release-tag }}
 
@@ -168,8 +172,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: 22
-          registry-url: https://registry.npmjs.org
+          node-version: 24
 
       - name: Run release checks
         run: just npm-release-check
@@ -198,5 +201,3 @@ jobs:
 
       - name: Publish npm package
         run: just npm-publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
